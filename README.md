@@ -66,8 +66,6 @@ This project explores and analyzes the content catalog available on Amazon Prime
 
 - Movies dominate the platform, making up the majority of content
 
-- The peak year for content addition was [e.g., 2020]*
-
 - U.S. and India are the top content-producing countries
 
 - Drama, Comedy, and Action are the most common genres
