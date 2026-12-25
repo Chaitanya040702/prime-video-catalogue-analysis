@@ -1,0 +1,30 @@
+Genre,titles,movies,avg_movie_minutes
+Drama,3687,3206,102.0
+Comedy,2099,1821,92.0
+Action,1657,1502,101.0
+Suspense,1501,1381,96.0
+Kids,1085,679,59.0
+Documentary,993,679,82.0
+Special Interest,980,707,85.0
+Horror,875,845,89.0
+Romance,674,592,111.0
+Animation,547,279,54.0
+Arts & Culture,483,444,75.0
+Science Fiction,457,399,92.0
+International,355,284,131.0
+TV Shows,263,0,
+Adventure,259,230,102.0
+Western,234,224,81.0
+Sports,160,106,87.0
+Music Videos and Concerts,155,149,58.0
+Unscripted,152,1,80.0
+Arthouse,141,140,93.0
+LGBTQ,113,91,90.0
+Young Adult Audience,87,75,94.0
+Fitness,83,72,21.0
+Anime,80,29,74.0
+Fantasy,68,51,101.0
+Faith and Spirituality,66,57,87.0
+Military and War,44,36,92.0
+Historical,31,12,118.0
+Talk Show and Variety,14,1,57.0
